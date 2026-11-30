@@ -184,3 +184,9 @@ This project demonstrates the application of computer vision and deep learning t
 
 It combines AI-based image analysis, backend API development, and database integration to explore how automated quality inspection can support the garment manufacturing industry.
 
+## Project Team Members 
+- Yashika Vashist
+_ Diya Ahuja
+- Suhani Gupta
+- Vani soni
+
