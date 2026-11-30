@@ -186,7 +186,7 @@ It combines AI-based image analysis, backend API development, and database integ
 
 ## Project Team Members 
 - Yashika Vashist
-_ Diya Ahuja
+- Diya Ahuja
 - Suhani Gupta
 - Vani soni
 
