@@ -184,12 +184,3 @@ This project demonstrates the application of computer vision and deep learning t
 
 It combines AI-based image analysis, backend API development, and database integration to explore how automated quality inspection can support the garment manufacturing industry.
 
-## Author
-
-**Developed as an AI-based garment quality inspection project.**
-
-**Domain:** Artificial Intelligence | Computer Vision | Deep Learning | Backend Development
-
----
-
-*This project is developed for educational and practical exploration of AI-powered garment defect detection.*
